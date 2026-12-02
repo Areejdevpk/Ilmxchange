@@ -11,7 +11,7 @@
 ![Supabase](https://img.shields.io/badge/Supabase-Storage_%2B_Edge_Functions-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
 ![Hilt](https://img.shields.io/badge/Hilt-Dependency_Injection-34A853?style=for-the-badge&logo=android&logoColor=white)
 
-*Final Year Project · Upload study material, earn IlmCoins, unlock what you need. No real money involved.*
+*Contract Project · Upload study material, earn IlmCoins, unlock what you need. No real money involved.*
 
 </div>
 
